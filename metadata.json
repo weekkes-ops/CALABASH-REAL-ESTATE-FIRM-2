@@ -1,0 +1,7 @@
+{
+  "name": "Calabash Real Estate",
+  "description": "A professional real estate platform for Calabash Real Estate Firm1 in Freetown, Sierra Leone, featuring property listings, user authentication, and premium services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
